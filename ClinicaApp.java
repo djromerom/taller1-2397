@@ -15,7 +15,7 @@ import java.util.Scanner;
 public class ClinicaApp {
 
     // ====== Índices de cada campo (usarlos SIEMPRE en lugar de 0,1,2...) ======
-    static final int ID = 0;
+    static final int ID = 8;
     static final int PACIENTE = 1;
     static final int ESPECIALIDAD = 2;
     static final int DURACION = 3;
