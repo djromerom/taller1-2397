@@ -69,6 +69,9 @@ public class ClinicaApp {
         // 2. Validar que el ID no exista ya (usar buscarIndicePorId).
         // 3. Crear el arreglo: String[] turno = new String[CAMPOS];
         // 4. Agregarlo a la lista con turnos.add(turno);
+        Integer id = leerEntero("Digite su identificador");
+        String patientName = leerTexto("Escriba el nombre del paciente");
+        String specialistName = leerTexto("");
     }
 
     static void mostrarTurnos() {
